@@ -841,7 +841,7 @@ const Register = () => {
 </div>
 
 
-<h1>h</h1>
+<h1>hi</h1>
       </div>
     </div>
   );
